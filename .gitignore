@@ -1,0 +1,6 @@
+﻿# dados baixados (grandes e com informacoes de beneficiarios) nunca entram no repositorio
+raw/
+clean/
+*.zip
+*.csv
+.ipynb_checkpoints/
